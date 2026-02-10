@@ -1,0 +1,40 @@
+# 编译产物
+*.o
+*.obj
+*.exe
+*.out
+*.bin
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+
+# 构建目录
+build/
+cmake-build-*/
+CMakeFiles/
+Makefile
+CMakeCache.txt
+compile_commands.json
+
+# IDE相关
+.idea/
+.vscode/
+*.sln
+*.vcxproj*
+*.user
+
+# 可执行文件
+demo_bool_limits
+type_learn
+
+# 日志文件
+*.log
+
+# 大文件
+*.zip
+
+# 系统文件
+.DS_Store
+Thumbs.db

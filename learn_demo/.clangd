@@ -1,0 +1,4 @@
+CompileFlags:
+  Add:
+    - -I/home/ruiqichao/cpp课程资料/learn_demo/ejson4cpp/src
+    - -std=c++17
